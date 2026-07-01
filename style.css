@@ -1,0 +1,7 @@
+body{font-family:Arial;text-align:center;margin:0;background:linear-gradient(#87ceeb,#7ed957);}
+.top,.controls{display:flex;justify-content:center;gap:20px;margin:10px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,100px);gap:15px;justify-content:center;margin:20px auto}
+.hole{width:100px;height:100px;background:#5b3a29;border-radius:50%;overflow:hidden;position:relative}
+.mole{position:absolute;left:15px;bottom:-80px;font-size:64px;transition:.2s}
+.show{bottom:5px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(3,28vw)}.hole{width:28vw;height:28vw}.mole{font-size:18vw;left:3vw}}
